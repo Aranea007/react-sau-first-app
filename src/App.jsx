@@ -1,6 +1,6 @@
 //rfc 
 import React from 'react'
-import Sau from './sau'
+import Sau from './Sau'
 import Eng from './Eng'
 
 export default function App() {
